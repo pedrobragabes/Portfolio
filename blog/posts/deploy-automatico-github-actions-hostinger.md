@@ -7,7 +7,6 @@ tags:
   - DevOps
   - GitHub Actions
   - Deploy
-cover: "https://pedrobragabes.com/assets/profile/Pedro Braga.webp"
 ---
 
 Automatizar deploy foi uma das melhorias com maior impacto no meu fluxo.
@@ -46,7 +45,7 @@ Checklist mínimo:
 
 - homepage carregando com HTTPS
 - links principais funcionando
-- formulário de contato respondendo
+- link de contato funcionando
 - sitemap acessível
 
 ## Conclusão

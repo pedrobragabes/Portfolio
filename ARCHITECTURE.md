@@ -1,44 +1,16 @@
 # Arquitetura
 
-## Contexto
+O site entrega documentos HTML completos. A página inicial, os projetos e os artigos têm URLs próprias em português e sob `/en/`. Os endereços do blog, os PDFs e as âncoras da navegação anterior foram mantidos.
 
-Este projeto é um portfólio público. Seus requisitos principais são disponibilidade, carregamento rápido, acessibilidade, SEO e manutenção simples. A arquitetura escolhida é um site estático sem backend próprio.
+## Geração
 
-## Componentes
+1. `scripts/build-blog.js` lê o Markdown com gray-matter e marked, associa as traduções, gera o RSS e reúne as URLs do sitemap.
+2. `scripts/pages.js` combina os dados locais e artigos com o HTML compartilhado. Também gera canonical, hreflang, Open Graph e os dados estruturados.
+3. Clean CSS e Terser produzem os arquivos minificados. Os testes verificam referências locais, versões de idioma, projetos e regras do pacote.
+4. `scripts/package-deploy.js` copia a seleção pública para dist/ e gera o manifesto de verificação. O conteúdo JSON já está incorporado ao HTML.
 
-1. `index.html`: página principal e fallback de conteúdo.
-2. `css/style.css`: estilos da página principal; `style.min.css` é o artefato publicado.
-3. `js/main.js`: comportamento da interface; arquivos `.min.js` são artefatos publicados.
-4. `data/content.json`: credenciais, depoimento e informações atualizáveis.
-5. `data/translations.json`: traduções PT/EN.
-6. `blog/posts/*.md`: fontes do blog.
-7. `scripts/build-blog.js`: gera páginas, RSS e sitemap.
-8. `tests/`: contratos mínimos de integridade do site e deploy.
+## Navegador
 
-## Fluxo de build
+A página inicial é montada por `scripts/home.js`. O botão de copiar usa a área de transferência nativa em contextos seguros. O idioma está na URL. O seletor grava a preferência em `portfolio-language` para a próxima visita à raiz. O tema inicial é escuro e a escolha manual continua em `theme`. Com armazenamento bloqueado, os links e controles continuam funcionais durante a visita. Sem JavaScript, os dois idiomas, os PDFs, os projetos e os artigos continuam acessíveis.
 
-```text
-Markdown + HTML/CSS/JS fonte
-          ↓
-scripts/build-blog.js + minificadores
-          ↓
-HTML do blog + RSS + sitemap + assets minificados
-          ↓
-smoke tests
-          ↓
-pacote público dist/ + deployment.json
-          ↓
-deploy FTP + verificação do conteúdo remoto
-```
-
-## Decisões
-
-- Sem framework: o tamanho e a interatividade não justificam runtime ou bundler de aplicação.
-- Sem API/banco/admin: não existe requisito que compense custo operacional e superfície de ataque.
-- Conteúdo com fallback HTML: falha de JSON não pode deixar a página vazia.
-- Dependências mínimas e apenas para build.
-- Arquivos gerados versionados por compatibilidade com a hospedagem; o CI verifica que são regeneráveis.
-
-## Limites
-
-`index.html`, `style.css` e `main.js` ainda são grandes. A modularização deve preservar a saída estática e acontecer em mudanças pequenas, com testes de regressão. Não migrar para framework apenas por organização.
+O Google Analytics preexistente carrega apenas na página inicial do domínio de produção. Não há dependência de FormSubmit, CDN de ícones ou API para renderizar a página. A configuração de hospedagem mantém o tratamento local de erros em português e inglês.

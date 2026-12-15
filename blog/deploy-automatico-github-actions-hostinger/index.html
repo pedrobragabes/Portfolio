@@ -1,53 +1,44 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Deploy automático com GitHub Actions e Hostinger (FTP) | Blog Pedro Braga</title>
-  <meta name="description" content="Como publicar site estático automaticamente na Hostinger usando GitHub Actions com segurança e rollback simples.">
-  <meta name="author" content="Pedro Braga">
-  <link rel="canonical" href="https://pedrobragabes.com/blog/deploy-automatico-github-actions-hostinger/">
-  <link rel="icon" type="image/png" href="/assets/favicon/PB.png">
-  <meta property="og:type" content="article">
-  <meta property="og:title" content="Deploy automático com GitHub Actions e Hostinger (FTP) | Blog Pedro Braga">
-  <meta property="og:description" content="Como publicar site estático automaticamente na Hostinger usando GitHub Actions com segurança e rollback simples.">
-  <meta property="og:url" content="https://pedrobragabes.com/blog/deploy-automatico-github-actions-hostinger/">
-  <meta property="og:image" content="https://pedrobragabes.com/assets/profile/Pedro Braga.webp">
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:title" content="Deploy automático com GitHub Actions e Hostinger (FTP) | Blog Pedro Braga">
-  <meta property="twitter:description" content="Como publicar site estático automaticamente na Hostinger usando GitHub Actions com segurança e rollback simples.">
-  <meta property="twitter:image" content="https://pedrobragabes.com/assets/profile/Pedro Braga.webp">
-  <link rel="alternate" type="application/rss+xml" title="RSS Blog Pedro Braga" href="/blog/rss.xml">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deploy automático com GitHub Actions e Hostinger (FTP) — Pedro Braga</title>
+<meta name="description" content="Como publicar site estático automaticamente na Hostinger usando GitHub Actions com segurança e rollback simples.">
+<link rel="canonical" href="https://pedrobragabes.com/blog/deploy-automatico-github-actions-hostinger/">
+<link rel="alternate" hreflang="pt-BR" href="https://pedrobragabes.com/blog/deploy-automatico-github-actions-hostinger/">
+<link rel="alternate" hreflang="en" href="https://pedrobragabes.com/en/blog/deploy-automatico-github-actions-hostinger/">
+<link rel="alternate" hreflang="x-default" href="https://pedrobragabes.com/blog/deploy-automatico-github-actions-hostinger/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Deploy automático com GitHub Actions e Hostinger (FTP) — Pedro Braga">
+<meta property="og:description" content="Como publicar site estático automaticamente na Hostinger usando GitHub Actions com segurança e rollback simples.">
+<meta property="og:url" content="https://pedrobragabes.com/blog/deploy-automatico-github-actions-hostinger/">
+<meta property="og:image" content="https://pedrobragabes.com/assets/profile/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Deploy automático com GitHub Actions e Hostinger (FTP) — Pedro Braga">
+<meta name="twitter:description" content="Como publicar site estático automaticamente na Hostinger usando GitHub Actions com segurança e rollback simples.">
+<meta name="twitter:image" content="https://pedrobragabes.com/assets/profile/share.png">
+<script type="application/ld+json">{"@context":"https://schema.org","url":"https://pedrobragabes.com/blog/deploy-automatico-github-actions-hostinger/","@type":"BlogPosting","headline":"Deploy automático com GitHub Actions e Hostinger (FTP)","description":"Como publicar site estático automaticamente na Hostinger usando GitHub Actions com segurança e rollback simples.","author":{"@type":"Person","name":"Pedro Braga"},"datePublished":"2026-04-10","dateModified":"2026-04-10","image":"https://pedrobragabes.com/assets/profile/share.png"}</script>
+<link rel="icon" href="/assets/favicon/pb.svg">
+<link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script src="/js/theme-bootstrap.min.js?v=3"></script>
+<link rel="stylesheet" href="/css/style.min.css?v=3">
+<script defer src="/js/main.min.js?v=3"></script>
 
-  <script src="/js/theme-bootstrap.min.js"></script>
-
-  <link rel="stylesheet" href="/css/blog.css">
-  
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Deploy automático com GitHub Actions e Hostinger (FTP)","datePublished":"2026-04-10","dateModified":"2026-04-10","description":"Como publicar site estático automaticamente na Hostinger usando GitHub Actions com segurança e rollback simples.","image":"https://pedrobragabes.com/assets/profile/Pedro Braga.webp","mainEntityOfPage":"https://pedrobragabes.com/blog/deploy-automatico-github-actions-hostinger/","author":{"@type":"Person","name":"Pedro Braga"},"publisher":{"@type":"Person","name":"Pedro Braga"}}</script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C7M61DXD7W"></script>
-  <script src="/js/analytics.min.js"></script>
 </head>
-<body class="blog-article">
-  <a href="#main-content" class="skip-link">Pular para o conteudo principal</a>
-
-  <header class="blog-header">
-    <div class="container">
-      <a class="blog-logo" href="/">Pedro Braga</a>
-      <nav class="blog-nav" aria-label="Navegacao do blog">
-        <a class="blog-nav__link" href="/">Inicio</a>
-        <a class="blog-nav__link" href="/blog/">Blog</a>
-      </nav>
-    </div>
-  </header>
-
-  <main class="blog-main" id="main-content">
-    <article class="article container">
-  <a class="back-link" href="/blog/">← Voltar para o blog</a>
-  <p class="eyebrow">10 de abril de 2026</p>
-  <h1>Deploy automático com GitHub Actions e Hostinger (FTP)</h1>
-  <p class="article-description">Como publicar site estático automaticamente na Hostinger usando GitHub Actions com segurança e rollback simples.</p>
-  <div class="post-tags"><span class="tag">DevOps</span><span class="tag">GitHub Actions</span><span class="tag">Deploy</span></div>
-  <div class="article-content"><p>Automatizar deploy foi uma das melhorias com maior impacto no meu fluxo.</p>
+<body>
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<header><nav aria-label="Navegação principal">
+<a class="brand" href="/"><img src="/assets/favicon/pb.svg" width="54" height="36" alt="Pedro Braga"></a>
+<a class="jump" href="/#projects">Projetos</a>
+<a class="experience" href="/#servicos">Experiência</a>
+<a class="navlink" href="/#studies">Estudos</a>
+<a class="lang" href="/en/blog/deploy-automatico-github-actions-hostinger/" lang="en" aria-label="EN · Switch to English"><svg aria-hidden="true" class="globe" width="18" height="18" viewBox="0 0 24 24"><path d="M22 12a10 10 0 11-20 0 10 10 0 0120 0M2 12h20M12 2q-8 10 0 20 8-10 0-20"/></svg>EN</a>
+<button hidden aria-label="Tema claro" aria-pressed="false"><svg aria-hidden="true" class="sun" width="18" height="18" viewBox="0 0 24 24"><path d="M17 12a5 5 0 11-10 0 5 5 0 0110 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg aria-hidden="true" class="moon" width="18" height="18" viewBox="0 0 24 24"><path d="M21 13A9 9 0 1111 3a8 8 0 0010 10Z"/></svg></button>
+</nav></header>
+<main id="main" tabindex="-1"><article><a class="back" href="/blog/">← Blog</a>
+<h1>Deploy automático com GitHub Actions e Hostinger (FTP)</h1><time datetime="2026-04-10">10 de abril de 2026</time><p>Automatizar deploy foi uma das melhorias com maior impacto no meu fluxo.</p>
 <p>Com GitHub Actions, cada push na <code>main</code> já envia a versão nova para produção.</p>
 <h2>1. Secrets necessários</h2>
 <p>No repositório GitHub:</p>
@@ -76,21 +67,17 @@
 <ul>
 <li>homepage carregando com HTTPS</li>
 <li>links principais funcionando</li>
-<li>formulário de contato respondendo</li>
+<li>link de contato funcionando</li>
 <li>sitemap acessível</li>
 </ul>
 <h2>Conclusão</h2>
 <p>Deploy automático reduz erro manual, acelera entrega e deixa o projeto mais profissional.</p>
 <p>No próximo artigo posso detalhar como combinar esse fluxo com validação de qualidade antes do upload.</p>
-</div>
-</article>
-  </main>
-
-  <footer class="blog-footer">
-    <div class="container">
-      <p>© 2026 Pedro Braga. Todos os direitos reservados.</p>
-      <a href="/blog/rss.xml">RSS do Blog</a>
-    </div>
-  </footer>
+</article></main>
+<footer id="contact"><div class="address"><a href="mailto:pedrobraga855@gmail.com"><svg aria-hidden="true" class="mail" width="18" height="18" viewBox="0 0 24 24"><path d="M2 5h20v14H2z M2 6l10 7 10-7"/></svg> pedrobraga855@gmail.com</a>
+<button hidden class="copy" aria-label="Copiar e-mail" title="Copiar e-mail" data-done="E-mail copiado" data-error="Selecione o endereço para copiar"><svg aria-hidden="true" class="copy" width="18" height="18" viewBox="0 0 24 24"><path d="M9 9h12v12H9zM5 15H3V3h12v2"/></svg><svg aria-hidden="true" class="check" width="18" height="18" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg></button>
+<span role="status"></span></div>
+<span>Projetos comerciais · <a href="https://bragacode.dev/">BragaCode <svg aria-hidden="true" class="out" width="18" height="18" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></span>
+<small>© <span id="year">2026</span> Pedro Braga</small></footer>
 </body>
 </html>

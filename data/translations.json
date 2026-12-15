@@ -1,370 +1,148 @@
 {
-    "pt": {
-        "nav": {
-            "about": "Sobre",
-            "solutions": "Atuação",
-            "skills": "Competências",
-            "projects": "Projetos",
-            "education": "Formação",
-            "blog": "Blog",
-            "contact": "Contato"
-        },
-        "a11y": {
-            "skip_to_content": "Pular para o conteúdo principal",
-            "reading_progress": "Progresso de leitura",
-            "back_to_top": "Voltar ao topo",
-            "main_menu": "Menu principal",
-            "toggle_theme": "Alternar tema de cores",
-            "open_menu": "Abrir menu",
-            "profile_image": "Pedro Braga - Engenheiro de Software",
-            "whatsapp_contact": "Conversar no WhatsApp",
-            "enlarged_project_image": "Visualização ampliada do projeto",
-            "close_zoom": "Fechar zoom"
-        },
-        "hero": {
-            "badge": "Aberto para oportunidades",
-            "greeting": "Olá, eu sou",
-            "name": "Pedro Braga",
-            "role": "Software Engineer | Backend & DevOps",
-            "description": "Backend · Automação · Sistemas de e-commerce · Infraestrutura. Desenvolvo produtos, integrações e sistemas internos que conectam software a operações reais.",
-            "cta_projects": "Ver projetos",
-            "cta_cv": "Currículo"
-        },
-        "about": {
-            "label": "Sobre",
-            "title": "Quem sou eu",
-            "text1": "Cresci dentro de uma loja de computadores. Entre hardware, software e problemas do dia a dia, aprendi a construir tecnologia que funciona para quem precisa dela.",
-            "text2": "Hoje trabalho com backend, APIs, automação e infraestrutura. Meu HomeLab com Proxmox é um espaço para estudar, testar e operar serviços próprios.",
-            "text3": "Sou Software Engineer na AquaFlora AgroShop, com atuação em e-commerce, integrações e ferramentas internas. Curso Engenharia de Computação na UNIVESP."
-        },
-        "services": {
-            "label": "Atuação",
-            "title": "Áreas em que trabalho",
-            "card1_title": "Backend & APIs",
-            "card1_desc": "Integrações entre sistemas, contratos de dados e ferramentas para operações reais.",
-            "card2_title": "Automação & IA aplicada",
-            "card2_desc": "Rotinas de catálogo, processamento de dados e automação com revisão humana.",
-            "card3_title": "E-commerce & Infraestrutura",
-            "card3_desc": "WooCommerce, SEO técnico, Docker, Linux e operação de serviços web."
-        },
-        "skills": {
-            "label": "Competências",
-            "title": "O que eu uso"
-        },
-        "projects": {
-            "label": "Portfólio",
-            "title": "Projetos em Destaque",
-            "subtitle": "Experiência profissional e produtos próprios. Contexto, contribuição e estágio atual de cada projeto.",
-            "view_case": "Ver Case Study →",
-            "btn_site": "Ver Site",
-            "btn_code": "GitHub",
-            "tag_1": "Experiência profissional",
-            "tag_2": "Produto próprio",
-            "tag_4": "Produto próprio · editorial",
-            "tag_5": "Infraestrutura",
-            "tag_6": "Game Development",
-            "description_1": "Loja WooCommerce e sincronização de estoque e preços em Python. AquaApps validado localmente; Commerce Agent em desenvolvimento.",
-            "description_2": "Guia comercial local com busca, perfis e contato. PWA com API Express e PostgreSQL, em evolução.",
-            "description_4": "Portal próprio de games com frontend Next.js e WordPress como CMS. Conteúdo editorial real e operação contínua.",
-            "description_5": "Servidor Proxmox com aplicações de estoque, automações e containers Docker. Infraestrutura pessoal usada para resolver problemas reais.",
-            "description_6": "Engine de card game em JavaScript puro com sistema de turnos, IA adversária, persistência de estado e regras de domínio sem dependência de frameworks.",
-            "secondary_title": "Outros projetos e laboratório",
-            "secondary_description": "Produtos em evolução, infraestrutura pessoal e trabalhos de estudo."
-        },
-        "project_modal": {
-            "close": "Fechar",
-            "context": "Contexto",
-            "implementation": "Implementação",
-            "impact": "Impacto",
-            "metrics": "Métricas",
-            "demos": "Demos e referências",
-            "links": "Links do projeto",
-            "gallery": "Galeria"
-        },
-        "education": {
-            "label": "Formação",
-            "title": "Educação & Certificações",
-            "degree_title": "Bacharelado em Engenharia de Computação",
-            "degree_university": "UNIVESP - Universidade Virtual do Estado de São Paulo",
-            "degree_status": "Em andamento",
-            "degree_expected": "2025–2030 · conclusão prevista",
-            "certs_title": "Certificações & Formações"
-        },
-        "testimonials": {
-            "label": "Depoimentos",
-            "title": "O que dizem",
-            "role": "Dono @ AquaFlora AgroShop"
-        },
-        "contact": {
-            "label": "Contato",
-            "title": "Vamos conversar?",
-            "subtitle": "Conte sobre seu projeto ou oportunidade. Responderei o mais breve possível!",
-            "name": "Nome",
-            "name_placeholder": "Seu nome",
-            "email": "Email",
-            "email_placeholder": "seu@email.com",
-            "subject": "Assunto",
-            "subject_placeholder": "Sobre o que quer conversar?",
-            "message": "Mensagem",
-            "message_placeholder": "Descreva seu projeto ou ideia...",
-            "service_label": "Área de interesse",
-            "service_placeholder": "Selecione uma opção",
-            "service_infra": "Infraestrutura & DevOps (Docker, Linux)",
-            "service_automation": "Automação e Bots (Python, Node.js)",
-            "service_ecom": "E-commerce & WordPress",
-            "service_software": "Desenvolvimento de Software / APIs",
-            "service_outro": "Oportunidade de trabalho / Outro",
-            "budget_label": "Tipo de contato",
-            "budget_placeholder": "Selecione uma opção",
-            "budget_discovery": "Projeto freelance",
-            "budget_sprint": "Proposta de emprego",
-            "budget_medio": "Parceria técnica",
-            "budget_grande": "Apenas networking",
-            "details_label": "Detalhes",
-            "details_placeholder": "Conte mais sobre o projeto, vaga ou ideia...",
-            "email_cta": "Chamar no Email",
-            "submit": "Enviar mensagem",
-            "whatsapp": "Chamar no WhatsApp"
-        },
-        "credentials": {
-            "in_progress": "Em andamento"
-        },
-        "footer": {
-            "developed": "Desenvolvido com <3 por Pedro Braga",
-            "rights": "Todos os direitos reservados"
-        },
-        "legal": {
-            "header": {
-                "back": "Voltar"
-            },
-            "hero": {
-                "title": "Institucional & Informações Legais",
-                "subtitle": "Esta página reúne os termos gerais de uso, diretrizes de privacidade e políticas aplicáveis à marca PB Digital.",
-                "updated": "Última atualização: 16 de janeiro de 2026"
-            },
-            "terms": {
-                "title": "Termos de uso",
-                "body": "O conteúdo deste site é informativo e institucional. Ao acessar, você concorda em utilizar as informações de forma lícita e respeitosa, em conformidade com a legislação aplicável.",
-                "item1": "Não é permitida a reprodução de conteúdos sem autorização.",
-                "item2": "As informações podem ser atualizadas sem aviso prévio.",
-                "item3": "O site pode conter links para terceiros, sujeitos às políticas desses serviços.",
-                "item4": "Estes termos se estendem ao uso dos softwares RastreIAGastos e CadastraFacil, regendo a licença de uso concedida aos usuários destas ferramentas.",
-                "note": "Para solicitações comerciais ou parcerias, entre em contato pelo e-mail abaixo."
-            },
-            "privacy": {
-                "title": "Privacidade",
-                "body": "Respeitamos a privacidade dos visitantes. Coletamos apenas informações essenciais para contato e atendimento, quando fornecidas voluntariamente, em conformidade com a LGPD e boas práticas de segurança.",
-                "item1": "Dados enviados via formulário são usados apenas para retorno de contato.",
-                "item2": "Não compartilhamos informações pessoais com terceiros sem consentimento.",
-                "item3": "Você pode solicitar a remoção de seus dados a qualquer momento.",
-                "saas_title": "Uso de Dados em Nossas Aplicações (SaaS)",
-                "saas_intro": "A PB Digital desenvolve e opera os softwares RastreIAGastos e CadastraFacil. Ao utilizar a autenticação \"Entrar com Google\" nestes serviços, coletamos e processamos estritamente:",
-                "saas": {
-                    "item1": "Endereço de e-mail: para criação de conta única e comunicação transacional.",
-                    "item2": "Nome e foto de perfil: para personalização da interface do usuário.",
-                    "item3": "Estes dados são utilizados exclusivamente para autenticação e funcionamento dos serviços contratados. Não vendemos dados de usuários para redes de publicidade nem utilizamos dados privados para treinamento de IA sem consentimento explícito."
-                }
-            },
-            "cookies": {
-                "title": "Cookies",
-                "body": "Este site pode utilizar cookies para melhorar a experiência de navegação e medir desempenho. Você pode gerenciar permissões diretamente no seu navegador."
-            },
-            "notice": {
-                "title": "Aviso legal",
-                "body": "A PB Digital é um nome profissional e marca de atuação para serviços digitais. Nenhuma informação publicada aqui constitui oferta pública vinculante.",
-                "item1": "Projetos e cases apresentados são ilustrativos e podem variar conforme o contexto.",
-                "item2": "Resultados podem depender de fatores externos e de escopo contratado."
-            },
-            "contact": {
-                "title": "Contato institucional",
-                "body": "Para dúvidas legais, solicitações de dados ou questões institucionais:",
-                "email_label": "E-mail:",
-                "whatsapp_label": "WhatsApp:"
-            }
-        }
+  "pt": {
+    "lang": "pt-BR",
+    "skip": "Pular para o conteúdo",
+    "nav": "Navegação principal",
+    "projects": "Projetos",
+    "selected": "Projetos selecionados",
+    "resume": "Ver currículo",
+    "switch": "Switch to English",
+    "theme": "Tema claro",
+    "back": "Voltar ao início",
+    "all": "Todos os projetos",
+    "intro": "Estudo Engenharia de Computação na UNIVESP. Gosto de trabalhar com backend, automação e infraestrutura.",
+    "experience": "Experiência",
+    "contract": "Prestação de serviços",
+    "roles": [
+      [
+        "ago 2025 – hoje",
+        "Criei uma API em Node.js e Fastify para a equipe consultar preços e estoque. Também desenvolvi o AquaTV, que exibe campanhas nas TVs da loja mesmo sem internet."
+      ],
+      [
+        "jan – ago 2025",
+        "Criei a loja virtual em WooCommerce e automatizei a importação de produtos com Python."
+      ]
+    ],
+    "degree": "Engenharia de Computação",
+    "study": "Bacharelado em andamento",
+    "education": "Formação",
+    "language": "Inglês C1",
+    "contact": "Contato",
+    "commercial": "Projetos comerciais",
+    "visit": "Visitar o site",
+    "read": "Ler o guia",
+    "error": "Página não encontrada",
+    "missing": "O endereço pode ter mudado ou a página foi removida.",
+    "blog": "Notas sobre infraestrutura e desenvolvimento de software.",
+    "email": "E-mail",
+    "independent": "Trabalho independente",
+    "founder": "Fundador e desenvolvedor",
+    "businessText": "Desenvolvo lojas virtuais e sistemas sob medida. Cuido da integração com os processos de cada empresa e acompanho o software depois da publicação.",
+    "tools": "Tecnologias",
+    "infra": "Infraestrutura",
+    "copy": "Copiar e-mail",
+    "copied": "E-mail copiado",
+    "failed": "Selecione o endereço para copiar",
+    "graduation": "2025 – 2030 (previsão)",
+    "english": "Inglês avançado · C1",
+    "greeting": "Opaaa! Tenho {age} anos e estudo Engenharia de Computação na UNIVESP.",
+    "noAge": "Opaaa! Estudo Engenharia de Computação na UNIVESP.",
+    "interests": "Gosto de backend, automação e infraestrutura.",
+    "nextPhoto": "Mostrar próxima foto de Pedro Braga",
+    "studies": "Estudos",
+    "roadmap": "O que estou estudando",
+    "tracks": {
+      "development": "Desenvolvimento",
+      "engineering": "Engenharia de Computação",
+      "infrastructure": "Infraestrutura"
     },
-    "en": {
-        "nav": {
-            "about": "About",
-            "solutions": "Focus",
-            "skills": "Skills",
-            "projects": "Projects",
-            "education": "Education",
-            "blog": "Blog",
-            "contact": "Contact"
-        },
-        "a11y": {
-            "skip_to_content": "Skip to main content",
-            "reading_progress": "Reading progress",
-            "back_to_top": "Back to top",
-            "main_menu": "Main navigation",
-            "toggle_theme": "Toggle color theme",
-            "open_menu": "Open menu",
-            "profile_image": "Pedro Braga - Software Engineer",
-            "whatsapp_contact": "Contact me on WhatsApp",
-            "enlarged_project_image": "Enlarged project image",
-            "close_zoom": "Close zoom"
-        },
-        "hero": {
-            "badge": "Open to opportunities",
-            "greeting": "Hi, I'm",
-            "name": "Pedro Braga",
-            "role": "Software Engineer | Backend & DevOps",
-            "description": "Backend · Automation · E-commerce systems · Infrastructure. I build products, integrations and internal tools that connect software to real operations.",
-            "cta_projects": "View projects",
-            "cta_cv": "Resume"
-        },
-        "about": {
-            "label": "About",
-            "title": "Who am I",
-            "text1": "I grew up in a computer shop. Working with hardware, software and everyday problems taught me to build technology that works for the people who need it.",
-            "text2": "Today I work with backend systems, APIs, automation and infrastructure. My Proxmox HomeLab is a place to study, test and run personal services.",
-            "text3": "I am a Software Engineer at AquaFlora AgroShop, working on e-commerce, integrations and internal tools. I study Computer Engineering at UNIVESP."
-        },
-        "services": {
-            "label": "Focus",
-            "title": "Areas I work in",
-            "card1_title": "Backend & APIs",
-            "card1_desc": "System integrations, data contracts and tools for real operations.",
-            "card2_title": "Automation & applied AI",
-            "card2_desc": "Catalog workflows, data processing and automation with human review.",
-            "card3_title": "E-commerce & Infrastructure",
-            "card3_desc": "WooCommerce, technical SEO, Docker, Linux and web service operations."
-        },
-        "skills": {
-            "label": "Skills",
-            "title": "My Stack"
-        },
-        "projects": {
-            "label": "Portfolio",
-            "title": "Featured Projects",
-            "subtitle": "Professional experience and independent products. Context, contribution and current stage for each project.",
-            "view_case": "View Case Study →",
-            "btn_site": "View Site",
-            "btn_code": "GitHub",
-            "tag_1": "Professional experience",
-            "tag_2": "Independent product",
-            "tag_4": "Independent product · editorial",
-            "tag_5": "Infrastructure",
-            "tag_6": "Game Development",
-            "description_1": "WooCommerce store and Python inventory and price synchronization. AquaApps locally validated; Commerce Agent in development.",
-            "description_2": "Local business directory with search, profiles and contact. PWA with Express and PostgreSQL API, in development.",
-            "description_4": "Independent gaming portal with a Next.js frontend and WordPress CMS. Real editorial content and continuous operation.",
-            "description_5": "A Proxmox server running inventory applications, automation and Docker containers to solve real operating needs.",
-            "description_6": "A vanilla JavaScript card-game engine with turn management, opponent AI, persistent state and framework-free domain rules.",
-            "secondary_title": "Other projects and laboratory",
-            "secondary_description": "Evolving products, personal infrastructure and study projects."
-        },
-        "project_modal": {
-            "close": "Close",
-            "context": "Context",
-            "implementation": "Implementation",
-            "impact": "Impact",
-            "metrics": "Signals",
-            "demos": "Demos and references",
-            "links": "Project links",
-            "gallery": "Gallery"
-        },
-        "education": {
-            "label": "Education",
-            "title": "Education & Certifications",
-            "degree_title": "Bachelor’s degree in Computer Engineering",
-            "degree_university": "UNIVESP - Virtual University of São Paulo State",
-            "degree_status": "In progress",
-            "degree_expected": "2025–2030 · expected graduation",
-            "certs_title": "Certifications & Training"
-        },
-        "testimonials": {
-            "label": "Testimonials",
-            "title": "What they say",
-            "role": "Owner @ AquaFlora AgroShop"
-        },
-        "contact": {
-            "label": "Contact",
-            "title": "Let's talk?",
-            "subtitle": "Tell me about your project or opportunity. I'll get back to you ASAP!",
-            "name": "Name",
-            "name_placeholder": "Your name",
-            "email": "Email",
-            "email_placeholder": "you@email.com",
-            "subject": "Subject",
-            "subject_placeholder": "What do you want to talk about?",
-            "message": "Message",
-            "message_placeholder": "Describe your project or idea...",
-            "service_label": "Area of interest",
-            "service_placeholder": "Select an option",
-            "service_infra": "Infrastructure & DevOps (Docker, Linux)",
-            "service_automation": "Automation & Bots (Python, Node.js)",
-            "service_ecom": "E-commerce & WordPress",
-            "service_software": "Software Development / APIs",
-            "service_outro": "Job opportunity / Other",
-            "budget_label": "Contact type",
-            "budget_placeholder": "Select an option",
-            "budget_discovery": "Freelance project",
-            "budget_sprint": "Job offer",
-            "budget_medio": "Technical partnership",
-            "budget_grande": "Just networking",
-            "details_label": "Details",
-            "details_placeholder": "Tell me more about the project, position or idea...",
-            "email_cta": "Contact by Email",
-            "submit": "Send message",
-            "whatsapp": "Chat on WhatsApp"
-        },
-        "credentials": {
-            "in_progress": "In progress"
-        },
-        "footer": {
-            "developed": "Developed with ☕ by Pedro Braga",
-            "rights": "All rights reserved"
-        },
-        "legal": {
-            "header": {
-                "back": "Back"
-            },
-            "hero": {
-                "title": "Institutional & Legal Information",
-                "subtitle": "This page brings together the general terms of use, privacy guidelines, and policies applicable to the PB Digital brand.",
-                "updated": "Last updated: January 16, 2026"
-            },
-            "terms": {
-                "title": "Terms of use",
-                "body": "The content on this site is informational and institutional. By accessing it, you agree to use the information lawfully and respectfully, in compliance with applicable laws.",
-                "item1": "Content reproduction is not allowed without authorization.",
-                "item2": "Information may be updated without prior notice.",
-                "item3": "The site may contain links to third parties, subject to their policies.",
-                "item4": "These terms also apply to the use of the RastreIAGastos and CadastraFacil software, governing the license granted to users of these tools.",
-                "note": "For commercial requests or partnerships, contact us via the email below."
-            },
-            "privacy": {
-                "title": "Privacy",
-                "body": "We respect visitors' privacy. We collect only essential information for contact and support when voluntarily provided, in compliance with LGPD and security best practices.",
-                "item1": "Data submitted via the form is used only to respond to contact requests.",
-                "item2": "We do not share personal information with third parties without consent.",
-                "item3": "You may request deletion of your data at any time.",
-                "saas_title": "Data Use in Our Applications (SaaS)",
-                "saas_intro": "PB Digital develops and operates the RastreIAGastos and CadastraFacil software. When using \"Sign in with Google\" in these services, we strictly collect and process:",
-                "saas": {
-                    "item1": "Email address: for single account creation and transactional communication.",
-                    "item2": "Name and profile photo: to personalize the user interface.",
-                    "item3": "This data is used exclusively for authentication and operation of the contracted services. We do not sell user data to ad networks, nor use private data to train AI without explicit consent."
-                }
-            },
-            "cookies": {
-                "title": "Cookies",
-                "body": "This site may use cookies to improve the browsing experience and measure performance. You can manage permissions directly in your browser."
-            },
-            "notice": {
-                "title": "Legal notice",
-                "body": "PB Digital is a professional name and operating brand for digital services. No information published here constitutes a binding public offer.",
-                "item1": "Projects and case studies are illustrative and may vary by context.",
-                "item2": "Results may depend on external factors and the contracted scope."
-            },
-            "contact": {
-                "title": "Institutional contact",
-                "body": "For legal questions, data requests, or institutional matters:",
-                "email_label": "Email:",
-                "whatsapp_label": "WhatsApp:"
-            }
-        }
-    }
+    "states": {
+      "planned": "Planejado",
+      "studying": "Estudando",
+      "completed": "Concluído",
+      "reviewing": "Revisando"
+    },
+    "technical": "Decisões técnicas",
+    "work": "Minha contribuição",
+    "zoom": "Ampliar imagem",
+    "close": "Fechar",
+    "prev": "Imagem anterior",
+    "next": "Próxima imagem",
+    "gallery": "Imagens do projeto",
+    "related": "Ver projeto",
+    "full": "Abrir imagem original"
+  },
+  "en": {
+    "lang": "en",
+    "skip": "Skip to content",
+    "nav": "Main navigation",
+    "projects": "Projects",
+    "selected": "Selected projects",
+    "resume": "View résumé",
+    "switch": "Mudar para português",
+    "theme": "Light theme",
+    "back": "Back home",
+    "all": "All projects",
+    "intro": "I study Computer Engineering at UNIVESP. I enjoy backend development, automation and infrastructure.",
+    "experience": "Experience",
+    "contract": "Contract",
+    "roles": [
+      [
+        "Aug 2025 – present",
+        "I built the Node.js and Fastify catalog API staff use to check prices and stock, and AquaTV, which keeps in-store displays running offline."
+      ],
+      [
+        "Jan – Aug 2025",
+        "I built the WooCommerce store and automated product imports with Python."
+      ]
+    ],
+    "degree": "Computer Engineering",
+    "study": "Bachelor’s degree in progress",
+    "education": "Education",
+    "language": "English C1",
+    "contact": "Contact",
+    "commercial": "Commercial projects",
+    "visit": "Visit website",
+    "read": "Read the guide",
+    "error": "Page not found",
+    "missing": "The address may have changed or the page may have been removed.",
+    "blog": "Notes on infrastructure and software development.",
+    "email": "Email",
+    "independent": "Independent work",
+    "founder": "Founder and developer",
+    "businessText": "I build online stores and custom software, integrate them with each company’s existing workflows and maintain them after launch.",
+    "tools": "Technologies",
+    "infra": "Infrastructure",
+    "copy": "Copy email address",
+    "copied": "Email copied",
+    "failed": "Select the address to copy it",
+    "graduation": "2025 – 2030 (expected)",
+    "english": "Advanced English · C1",
+    "greeting": "Hi! I’m {age} and I study Computer Engineering at UNIVESP.",
+    "noAge": "Hi! I study Computer Engineering at UNIVESP.",
+    "interests": "I enjoy backend development, automation and infrastructure.",
+    "nextPhoto": "Show next photo of Pedro Braga",
+    "studies": "Studies",
+    "roadmap": "What I’m studying",
+    "tracks": {
+      "development": "Development",
+      "engineering": "Computer Engineering",
+      "infrastructure": "Infrastructure"
+    },
+    "states": {
+      "planned": "Planned",
+      "studying": "Studying",
+      "completed": "Completed",
+      "reviewing": "Reviewing"
+    },
+    "technical": "Engineering decisions",
+    "work": "My contribution",
+    "zoom": "Enlarge image",
+    "close": "Close",
+    "prev": "Previous image",
+    "next": "Next image",
+    "gallery": "Project gallery",
+    "related": "View project",
+    "full": "Open original image"
+  }
 }

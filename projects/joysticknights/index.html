@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JoysticKnights — Pedro Braga</title>
+<meta name="description" content="Desenvolvi a interface do portal de games em Next.js e mantive o WordPress para a equipe publicar notícias.">
+<link rel="canonical" href="https://pedrobragabes.com/projects/joysticknights/">
+<link rel="alternate" hreflang="pt-BR" href="https://pedrobragabes.com/projects/joysticknights/">
+<link rel="alternate" hreflang="en" href="https://pedrobragabes.com/en/projects/joysticknights/">
+<link rel="alternate" hreflang="x-default" href="https://pedrobragabes.com/projects/joysticknights/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="JoysticKnights — Pedro Braga">
+<meta property="og:description" content="Desenvolvi a interface do portal de games em Next.js e mantive o WordPress para a equipe publicar notícias.">
+<meta property="og:url" content="https://pedrobragabes.com/projects/joysticknights/">
+<meta property="og:image" content="https://pedrobragabes.com/assets/profile/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="JoysticKnights — Pedro Braga">
+<meta name="twitter:description" content="Desenvolvi a interface do portal de games em Next.js e mantive o WordPress para a equipe publicar notícias.">
+<meta name="twitter:image" content="https://pedrobragabes.com/assets/profile/share.png">
+
+<link rel="icon" href="/assets/favicon/pb.svg">
+<link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script src="/js/theme-bootstrap.min.js?v=3"></script>
+<link rel="stylesheet" href="/css/style.min.css?v=3">
+<script defer src="/js/main.min.js?v=3"></script>
+
+</head>
+<body>
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<header><nav aria-label="Navegação principal">
+<a class="brand" href="/"><img src="/assets/favicon/pb.svg" width="54" height="36" alt="Pedro Braga"></a>
+<a class="jump" href="/#projects">Projetos</a>
+<a class="experience" href="/#servicos">Experiência</a>
+<a class="navlink" href="/#studies">Estudos</a>
+<a class="lang" href="/en/projects/joysticknights/" lang="en" aria-label="EN · Switch to English"><svg aria-hidden="true" class="globe" width="18" height="18" viewBox="0 0 24 24"><path d="M22 12a10 10 0 11-20 0 10 10 0 0120 0M2 12h20M12 2q-8 10 0 20 8-10 0-20"/></svg>EN</a>
+<button hidden aria-label="Tema claro" aria-pressed="false"><svg aria-hidden="true" class="sun" width="18" height="18" viewBox="0 0 24 24"><path d="M17 12a5 5 0 11-10 0 5 5 0 0110 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg aria-hidden="true" class="moon" width="18" height="18" viewBox="0 0 24 24"><path d="M21 13A9 9 0 1111 3a8 8 0 0010 10Z"/></svg></button>
+</nav></header>
+<main id="main" tabindex="-1"><div class="project">
+    <a class="back" href="/#projects">← Todos os projetos</a>
+    <div class="project-head"><div><h1>JoysticKnights</h1><p>Desenvolvi a interface do portal de games em Next.js e mantive o WordPress para a equipe publicar notícias.</p></div>
+      <a href="https://joysticknights.com.br/">Visitar o site <svg aria-hidden="true" class="out" width="18" height="18" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+    <section class="showcase" aria-label="Imagens do projeto">
+    <figure>
+      <a class="enlarge" href="/assets/work/joysticknights.webp" aria-label="Ampliar imagem">
+        <img src="/assets/work/joysticknights.webp" alt="Notícias em destaque no portal JoysticKnights" fetchpriority="high">
+        <span>⤢ Ampliar imagem</span>
+      </a>
+      <figcaption aria-live="polite">Notícias em destaque no portal JoysticKnights</figcaption>
+    </figure>
+    <div class="thumbs"><a href="/assets/work/joysticknights.webp" aria-current="true" class="desktop">
+      <img src="/assets/work/joysticknights.webp" alt="Notícias em destaque no portal JoysticKnights"></a><a href="/assets/work/gallery/jogos-mobile.webp" aria-current="false" class="phone">
+      <img src="/assets/work/gallery/jogos-mobile.webp" alt="Notícias em destaque no celular"></a></div>
+    <dialog aria-label="Imagens do projeto">
+      <div class="light-tools"><a href="/assets/work/joysticknights.webp" target="_blank" rel="noopener">Abrir imagem original ↗</a>
+      <button class="close" aria-label="Fechar" autofocus>×</button></div>
+      <img class="large" src="/assets/work/joysticknights.webp" alt="Notícias em destaque no portal JoysticKnights">
+      <div class="light-nav"><button aria-label="Imagem anterior">←</button>
+      <span aria-live="polite"></span><button aria-label="Próxima imagem">→</button></div>
+    </dialog>
+  </section>
+    <section class="contribution"><h2>Minha contribuição</h2><div><h3>Publicar e ler</h3>
+<p>Mantenho a parte técnica do portal. Queria mudar a experiência de leitura sem obrigar quem escreve a aprender outra ferramenta de publicação.</p></div></section>
+    <details class="technical"><summary>Decisões técnicas</summary>
+      <p>Next.js, TypeScript, WordPress</p><h3>Como separei as duas partes</h3>
+<p>Implementei rotas no servidor que consultam o WordPress e entregam os dados à interface em React. Posso alterar a página de uma matéria sem mudar as ferramentas de quem escreve.</p>
+    </details>
+    <a class="back" href="/#projects">← Todos os projetos</a>
+  </div></main>
+<footer id="contact"><div class="address"><a href="mailto:pedrobraga855@gmail.com"><svg aria-hidden="true" class="mail" width="18" height="18" viewBox="0 0 24 24"><path d="M2 5h20v14H2z M2 6l10 7 10-7"/></svg> pedrobraga855@gmail.com</a>
+<button hidden class="copy" aria-label="Copiar e-mail" title="Copiar e-mail" data-done="E-mail copiado" data-error="Selecione o endereço para copiar"><svg aria-hidden="true" class="copy" width="18" height="18" viewBox="0 0 24 24"><path d="M9 9h12v12H9zM5 15H3V3h12v2"/></svg><svg aria-hidden="true" class="check" width="18" height="18" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg></button>
+<span role="status"></span></div>
+<span>Projetos comerciais · <a href="https://bragacode.dev/">BragaCode <svg aria-hidden="true" class="out" width="18" height="18" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></span>
+<small>© <span id="year">2026</span> Pedro Braga</small></footer>
+</body>
+</html>

@@ -1,68 +1,216 @@
 {
-  "certifications": [
-    {
-      "title": "Inglês Avançado C1",
-      "institution": "EF SET",
-      "credentialUrl": "https://cert.efset.org/pt/VMJDhJ",
-      "status": "completed",
-      "hours": "64/100",
-      "logo": "efset",
-      "isHighlight": true
-    },
-    {
-      "title": "Backend Node.js",
-      "institution": "Alura",
-      "credentialUrl": "https://cursos.alura.com.br/",
-      "status": "completed",
-      "hours": "80h+",
-      "logo": "alura"
-    },
-    {
-      "title": "Engenharia de Software",
-      "institution": "Alura",
-      "credentialUrl": "https://cursos.alura.com.br/",
-      "status": "completed",
-      "hours": "60h+",
-      "logo": "alura"
-    },
-    {
-      "title": "JavaScript & Lógica",
-      "institution": "Alura",
-      "credentialUrl": "https://cursos.alura.com.br/degree/certificate/f53c0415-6401-4ba8-a288-b946b78c4259?lang=pt_BR",
-      "status": "completed",
-      "hours": "40h",
-      "logo": "alura"
-    },
-    {
-      "title": "WordPress Full Stack",
-      "institution": "Alura",
-      "credentialUrl": "https://cursos.alura.com.br/degree/certificate/6ec63722-f65b-418b-b3d7-bd1565d332e7?lang",
-      "status": "completed",
-      "hours": "35h",
-      "logo": "alura"
-    }
-  ],
-  "testimonials": [
-    {
-      "id": 1,
-      "text": "A criação da nossa loja virtual era um desejo antigo, e o Pedro não só tirou isso do papel com maestria, como expandiu nossa visão. Ele entendeu nossas dores e transformou processos manuais em sistemas tão eficientes que hoje enxergamos a possibilidade de nos digitalizarmos por completo. O grande diferencial foi ele ter olhado para o nosso negócio, e não apenas para o código.",
-      "authorName": "Diego",
-      "authorRole": "Dono @ AquaFlora AgroShop",
-      "authorPhoto": "assets/testimonials/Diego Crente.jpg",
-      "authorInitial": "D"
-    }
-  ],
-  "contact": {
-    "sectionLabel": "Contato",
-    "sectionTitle": "Vamos construir sua solução?",
-    "sectionSubtitle": "Pronto para elevar o nível do seu projeto? Entre em contato e vamos discutir como posso ajudar.",
-    "email": "pedrobraga855@gmail.com",
-    "whatsappNumber": "5516996234322",
-    "whatsappMessage": "Olá Pedro, vi seu portfólio e gostaria de conversar sobre um projeto."
+  "name": "Pedro Braga",
+  "role": "Software Engineer",
+  "location": "Boa Esperança do Sul, SP",
+  "email": "pedrobraga855@gmail.com",
+  "github": "https://github.com/pedrobragabes",
+  "linkedin": "https://www.linkedin.com/in/pedrobragabes/",
+  "business": "https://bragacode.dev/",
+  "certificate": "https://cert.efset.org/pt/VMJDhJ",
+  "employer": "AquaFlora AgroShop",
+  "resume": {
+    "pt": "CV_Pedro_Braga_Software_Engineer.pdf",
+    "en": "Resume_Pedro_Braga_Software_Engineer.pdf"
   },
-  "education": {
-    "startedYear": 2025,
-    "expectedYear": 2030,
-    "status": "Em andamento"
+  "projects": {
+    "aquaflora": {
+      "name": "AquaFlora AgroShop",
+      "contributions": 2,
+      "stack": "Python, WooCommerce",
+      "pt": [
+        "Criei a loja virtual e o Stock Sync, que atualiza preços e estoque a partir das exportações do sistema de gestão.",
+        "Consulta no balcão",
+        "Desenvolvi uma API em Node.js e Fastify e uma interface em Next.js. A equipe consulta preços e estoque por nome, SKU ou código de barras.",
+        "AquaTV",
+        "Criei o painel de programação, a API e o player para Android TV. O player guarda as mídias no dispositivo para continuar exibindo as campanhas quando a conexão cai.",
+        "Como ler o catálogo",
+        "O sistema de gestão da AquaFlora não oferecia uma API adequada para a loja virtual. Usei os arquivos CSV que ele já exportava e escrevi um processo em Python para normalizar e validar os dados.",
+        "O que pode mudar",
+        "Uso o SKU para localizar produtos existentes e atualizo apenas o preço e o estoque. Assim, a equipe pode editar descrições e fotos na loja sem perder o trabalho na próxima sincronização.",
+        "Quando a exportação falha",
+        "Se o arquivo está corrompido, mantenho a última versão válida do catálogo. A mesma base alimenta as consultas da equipe por nome, SKU ou código de barras."
+      ],
+      "en": [
+        "I built the online store and Stock Sync, which updates prices and inventory using exports from the store’s ERP.",
+        "At the counter",
+        "I built a Node.js and Fastify API with a Next.js interface. Staff can look up prices and stock by name, SKU or barcode.",
+        "AquaTV",
+        "I built a scheduling dashboard, an API and an Android TV player. The player caches media on the device so it can keep showing campaigns when the network drops.",
+        "Reading the catalog",
+        "The store’s ERP lacked a suitable API. I used its existing CSV exports and wrote a Python process to normalize and validate the data.",
+        "Limiting updates",
+        "I match existing products by SKU and update only prices and stock levels. The team can edit product descriptions and photos in WooCommerce without losing changes on the next sync.",
+        "Handling broken exports",
+        "If an export is corrupt, I keep the last valid snapshot. Staff can search the same catalog by name, SKU or barcode."
+      ],
+      "alt": {
+        "pt": "Página inicial da loja com a promoção de quarta-feira para cães e gatos",
+        "en": "Store homepage with Wednesday’s promotion for dogs and cats"
+      },
+      "technicalStack": "Python, WooCommerce, Node.js, Fastify, Next.js, React Native, Expo",
+      "gallery": [
+        {
+          "file": "loja",
+          "pt": "Catálogo da loja com filtros por categoria",
+          "en": "Store catalog with category filters"
+        }
+      ]
+    },
+    "promogames": {
+      "name": "PromoGames",
+      "stack": "Next.js, TypeScript, WordPress",
+      "pt": [
+        "Desenvolvi a plataforma de notícias e ofertas de games em parceria com o responsável pelo portal nos EUA.",
+        "Notícias e ofertas",
+        "Organizei o acesso aos grupos de WhatsApp e Telegram na página inicial. Na área de notícias, trabalhei na navegação entre destaques, categorias e artigos em telas grandes e pequenas.",
+        "Antes e depois da publicação",
+        "Mantive o WordPress como editor e construí o site público em Next.js. Implementei prévias para a redação conferir os artigos, atualização das páginas após a publicação e testes automatizados."
+      ],
+      "en": [
+        "I built a gaming news and deals platform with the US-based lead of the publication.",
+        "News and deals",
+        "I put WhatsApp and Telegram group links on the homepage. For the news section, I worked on navigation between featured stories, categories and articles on desktop and mobile.",
+        "Before and after publication",
+        "I kept WordPress as the editor and built the public site in Next.js. I added editorial previews, page updates when articles go live and automated tests."
+      ],
+      "url": "https://promogamesbr.com/",
+      "alt": {
+        "pt": "Página dos grupos de ofertas do PromoGames",
+        "en": "PromoGames deals groups page"
+      },
+      "gallery": [
+        {
+          "file": "grupos-mobile",
+          "pt": "Grupos de ofertas no celular",
+          "en": "Deal groups on mobile",
+          "mobile": true
+        },
+        {
+          "file": "noticias",
+          "pt": "Destaques da seção de notícias",
+          "en": "Featured stories in the news section"
+        },
+        {
+          "file": "noticias-mobile",
+          "pt": "Navegação pelas notícias no celular",
+          "en": "Browsing stories on mobile",
+          "mobile": true
+        },
+        {
+          "file": "artigo",
+          "pt": "Página de uma matéria",
+          "en": "Article page"
+        },
+        {
+          "file": "artigo-mobile",
+          "pt": "Leitura de uma matéria no celular",
+          "en": "Reading an article on mobile",
+          "mobile": true
+        }
+      ]
+    },
+    "joysticknights": {
+      "name": "JoysticKnights",
+      "stack": "Next.js, TypeScript, WordPress",
+      "url": "https://joysticknights.com.br/",
+      "pt": [
+        "Desenvolvi a interface do portal de games em Next.js e mantive o WordPress para a equipe publicar notícias.",
+        "Publicar e ler",
+        "Mantenho a parte técnica do portal. Queria mudar a experiência de leitura sem obrigar quem escreve a aprender outra ferramenta de publicação.",
+        "Como separei as duas partes",
+        "Implementei rotas no servidor que consultam o WordPress e entregam os dados à interface em React. Posso alterar a página de uma matéria sem mudar as ferramentas de quem escreve."
+      ],
+      "en": [
+        "I built the gaming site in Next.js and kept WordPress for the editorial team.",
+        "Writing and reading",
+        "I maintain the technical side of the site. I wanted to change how readers browse stories while keeping the publishing tools familiar to writers.",
+        "Separating the two",
+        "I kept WordPress as the CMS and built a React frontend with Next.js. Server routes fetch content for the pages. I can now change how articles appear while the editors keep working in WordPress."
+      ],
+      "alt": {
+        "pt": "Notícias em destaque no portal JoysticKnights",
+        "en": "Featured gaming stories on JoysticKnights"
+      },
+      "gallery": [
+        {
+          "file": "jogos-mobile",
+          "pt": "Notícias em destaque no celular",
+          "en": "Featured news on mobile",
+          "mobile": true
+        }
+      ]
+    },
+    "homelab": {
+      "name": "HomeLab",
+      "stack": "Proxmox, Linux, Docker",
+      "article": "homelab-proxmox-guia-pratico",
+      "pt": [
+        "Servidor que mantenho em casa para testar redes, containers e backups.",
+        "O que roda em casa",
+        "Uso o Proxmox para hospedar serviços pessoais e testar automações. Separo em máquinas virtuais os serviços que precisam de mais isolamento. Para tarefas menores, uso containers LXC.",
+        "Recuperação",
+        "Mantenho os backups em armazenamento separado e programo as cópias automáticas com retenção semanal. Escrevi um guia com as escolhas que fiz na primeira instalação."
+      ],
+      "en": [
+        "A home server where I experiment with networking, containers and backups.",
+        "What I run at home",
+        "I use Proxmox to host personal services and test automations. I put services that need stronger isolation in separate virtual machines and use LXC containers for lighter tasks.",
+        "Recovery",
+        "I keep backups on separate storage and schedule automatic copies with weekly retention. I wrote a guide covering the choices I made during my first installation."
+      ]
+    },
+    "bragacode": {
+      "name": "BragaCode",
+      "stack": "Next.js, TypeScript, Tailwind CSS",
+      "url": "https://bragacode.dev/",
+      "pt": [
+        "Construí o site da minha empresa para mostrar o que desenvolvi e explicar as escolhas técnicas de cada projeto.",
+        "Como mostrar o trabalho",
+        "Uma loja quer saber como manter o estoque em dia. Quem desenvolve quer entender como o sistema recebe e valida os dados. Organizei cada projeto para atender a essas duas leituras.",
+        "Detalhes sob demanda",
+        "A página começa com o problema e as telas do produto. Deixei as decisões de arquitetura em uma seção expansível, para quem quiser examinar a implementação."
+      ],
+      "en": [
+        "The website for my software business. I built it to show the services I offer and the technical decisions behind each project.",
+        "Writing for two audiences",
+        "A retailer wants to know how to keep inventory up to date. An engineer might want to know how data enters the system and gets validated. I designed the project pages for both readers.",
+        "Optional technical details",
+        "Each page opens with the problem and product screenshots. I put the architecture decisions in an expandable section for readers who want to explore the implementation."
+      ],
+      "alt": {
+        "pt": "Página inicial da BragaCode",
+        "en": "BragaCode homepage"
+      },
+      "gallery": [
+        {
+          "file": "bc-mobile",
+          "pt": "Serviços no celular",
+          "en": "Services on mobile",
+          "mobile": true
+        }
+      ]
+    }
+  },
+  "tools": [
+    [
+      "python",
+      "nodedotjs",
+      "postgresql"
+    ],
+    [
+      "typescript",
+      "react",
+      "nextdotjs"
+    ],
+    [
+      "linux",
+      "docker",
+      "proxmox"
+    ]
+  ],
+  "age": 20,
+  "experiencePhotos": {
+    "aquaflora": [],
+    "bragacode": []
   }
 }

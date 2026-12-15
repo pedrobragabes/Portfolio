@@ -1,0 +1,117 @@
+[
+  {
+    "id": "curso-dev",
+    "category": "development",
+    "order": 1,
+    "status": "studying",
+    "institution": "Curso.dev",
+    "public": true,
+    "title": {
+      "pt": "APIs e testes de integração",
+      "en": "APIs and integration testing"
+    },
+    "description": {
+      "pt": "No meu clone do TabNews, criei uma rota para consultar o status da aplicação. Escrevi um teste com Jest que faz uma requisição GET para /api/v1/status e verifica se a API responde com HTTP 200.",
+      "en": "In my TabNews clone, I added an endpoint to check the application’s status. I wrote a Jest test that sends a GET request to /api/v1/status and checks for an HTTP 200 response."
+    },
+    "links": [
+      {
+        "url": "https://github.com/pedrobragabes/clone-tabnews",
+        "label": {
+          "pt": "Ver código no GitHub",
+          "en": "View code on GitHub"
+        }
+      },
+      {
+        "url": "https://curso.dev/",
+        "label": {
+          "pt": "Acessar Curso.dev",
+          "en": "Visit Curso.dev"
+        }
+      }
+    ],
+    "logo": "curso-dev.png"
+  },
+  {
+    "id": "alura",
+    "category": "development",
+    "order": 2,
+    "status": "completed",
+    "institution": "Alura",
+    "public": true,
+    "title": {
+      "pt": "Lógica de programação com JavaScript",
+      "en": "Programming fundamentals with JavaScript"
+    },
+    "description": {
+      "pt": "Pratiquei funções e listas em JavaScript e resolvi desafios de lógica. A trilha Iniciante em programação reuniu cinco cursos.",
+      "en": "I practiced writing functions and working with lists in JavaScript, then applied both to programming challenges. The beginner track covered five courses."
+    },
+    "links": [
+      {
+        "url": "https://cursos.alura.com.br/degree/certificate/f53c0415-6401-4ba8-a288-b946b78c4259",
+        "label": {
+          "pt": "Ver certificado",
+          "en": "View certificate"
+        }
+      }
+    ]
+  },
+  {
+    "id": "alura-wordpress",
+    "category": "development",
+    "order": 3,
+    "status": "completed",
+    "institution": "Alura",
+    "public": true,
+    "title": {
+      "pt": "Criação de sites com WordPress",
+      "en": "Building websites with WordPress"
+    },
+    "description": {
+      "pt": "Comecei pela criação de um blog e depois explorei layouts responsivos, efeitos visuais e plugins.",
+      "en": "I started by building a blog, then explored responsive layouts, visual effects and plugins."
+    },
+    "links": [
+      {
+        "url": "https://cursos.alura.com.br/degree/certificate/6ec63722-f65b-418b-b3d7-bd1565d332e7",
+        "label": {
+          "pt": "Ver certificado",
+          "en": "View certificate"
+        }
+      }
+    ]
+  },
+  {
+    "id": "univesp",
+    "category": "engineering",
+    "order": 1,
+    "status": "studying",
+    "institution": "UNIVESP",
+    "public": true,
+    "title": {
+      "pt": "Engenharia de Computação",
+      "en": "Computer Engineering"
+    },
+    "description": {
+      "pt": "Comecei a graduação em 2025. Para organizar as disciplinas, criei uma aplicação em Next.js e TypeScript que reúne atividades, prazos e notas. Os dados ficam no Cloudflare D1.",
+      "en": "I started my degree in 2025. To keep track of coursework, I built a Next.js and TypeScript app for assignments, deadlines and grades. It stores data in Cloudflare D1."
+    },
+    "links": [
+      {
+        "url": "https://github.com/pedrobragabes/Estudos-UNIVESP",
+        "label": {
+          "pt": "Ver organizador acadêmico",
+          "en": "View my study planner"
+        }
+      },
+      {
+        "url": "https://univesp.br/",
+        "label": {
+          "pt": "Acessar UNIVESP",
+          "en": "Visit UNIVESP"
+        }
+      }
+    ]
+  }
+]

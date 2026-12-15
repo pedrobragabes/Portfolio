@@ -1,14 +1,13 @@
-(function () {
-    'use strict';
-
-    try {
-        var savedTheme = localStorage.getItem('theme');
-        var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-        var theme = savedTheme || (prefersDark ? 'dark' : 'light');
-        document.documentElement.setAttribute('data-theme', theme);
-        document.documentElement.style.backgroundColor = theme === 'dark' ? '#121212' : '#F5F0E8';
-    } catch (error) {
-        document.documentElement.setAttribute('data-theme', 'light');
-        document.documentElement.style.backgroundColor = '#F5F0E8';
-    }
-})();
+try {
+  const root = document.documentElement;
+  const theme = localStorage.getItem('theme');
+  root.dataset.theme = theme === 'light' ? 'light' : 'dark';
+  if (location.pathname === '/' && localStorage.getItem('portfolio-language') === 'en') {
+    location.replace('/en/' + location.search + location.hash);
+  }
+  if (location.pathname.startsWith('/en/') && root.lang === 'pt-BR') {
+    location.replace('/en/404.html');
+  }
+} catch {
+  // Static pages also work without storage.
+}

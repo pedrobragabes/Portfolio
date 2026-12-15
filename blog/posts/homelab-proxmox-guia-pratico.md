@@ -7,7 +7,6 @@ tags:
   - Infraestrutura
   - Proxmox
   - Linux
-cover: "https://pedrobragabes.com/assets/profile/Pedro Braga.webp"
 ---
 
 Montar um **home lab** foi o passo que mais acelerou meu aprendizado em infraestrutura.

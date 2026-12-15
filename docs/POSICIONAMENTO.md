@@ -1,31 +1,9 @@
-# Posicionamento e escopo
+# Posicionamento
 
-| Identidade | Público e finalidade | Conteúdo principal |
-| --- | --- | --- |
-| Pedro Braga / pedrobragabes.com | Recrutadores, pares e contato profissional | Engenharia, experiência, projetos selecionados, formação, GitHub, LinkedIn e currículo |
-| BragaCode | Empresas que precisam de software | Serviços, problemas operacionais, cases comerciais, processo, orçamento e contato |
-| CadastraFácil | Usuários do produto | Marca, landing, aplicação, documentação e integrações próprias |
+Pedro Braga apresenta o trabalho pessoal de engenharia. A BragaCode recebe os contatos comerciais por um link discreto no rodapé. Não há formulário comercial, depoimentos ou oferta de serviços no portfólio.
 
-CadastraFácil é o produto prioritário em desenvolvimento. RastreIAGastos fica como side project/laboratório. A criação de páginas, planos ou promessas de produto depende de capacidade demonstrável. A atualização do currículo, PDFs, LaTeX, LinkedIn e README do perfil GitHub fica para uma solicitação posterior; não confundir o repositório de perfil `pedrobragabes/pedrobragabes` com o repositório do site.
+A experiência na AquaFlora é prestação de serviços, com evolução de Web Developer para Software Engineer em agosto de 2025. A fundação da BragaCode aparece na introdução, sem atribuir uma data não confirmada.
 
-## Direção imediata
+Os projetos selecionados mostram integração de catálogo, publicação editorial e infraestrutura pessoal. PromoGames é uma colaboração internacional. Não há promessa de lançamento nem afirmação de que todos os componentes estão em produção. Consulte a [política de estudos de caso](CASES.md) antes de incluir projetos.
 
-Pedro Braga — Software Engineer. Backend, automação, sistemas de e-commerce e infraestrutura. A narrativa mostra software aplicado a operações reais. O cargo na AquaFlora é Software Engineer.
-
-Preservar preto, creme, dourado, títulos serifados e fotografia P&B. Primeiro corrigir conteúdo; o rework editorial vem depois de cases demonstráveis. Evitar transformar a manutenção do portfólio em um projeto maior que o produto principal.
-
-## Próximas decisões
-
-- AquaFlora: case principal por componente, responsabilidade e maturidade.
-- JoysticKnights: plataforma editorial própria; separar produção atual da evolução headless.
-- ComércioBES / BragaCommerce: confirmar escopo atual e demonstração antes de destacar.
-- CadastraFácil: em desenvolvimento até um MVP demonstrável.
-- HomeLab: laboratório/infraestrutura, com menor peso.
-- Kingdom of Aen: histórico/GitHub. Florescer Garden sai da vitrine.
-- Promo Games entra quando finalizado e publicável.
-
-Formulário comercial e depoimentos completos devem se concentrar na BragaCode depois que domínio, canais e evidências estiverem confirmados. Não promover uma URL privada ou presumir domínio ainda não escolhido.
-
-## Fora desta entrega
-
-Reescrita integral, migração de framework, novos sistemas, currículo e conteúdo de outros repositórios. A limpeza atual preserva o formulário, blog, temas e tradução até a substituição planejada.
+A fonte mais recente para os textos é o currículo em inglês em `assets/resume/`. O PDF em português tem uma seleção anterior de projetos. O histórico de decisões de setembro de 2026 está em [Fontes dos projetos](FONTES-DOS-PROJETOS.md).

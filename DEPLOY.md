@@ -8,10 +8,10 @@ Push na `main` dispara `.github/workflows/deploy-hostinger.yml`. Push em branch 
 
 ## Pipeline
 
-1. Node.js 22, npm ci e build (blog, minificação e smoke tests).
+1. Node.js 22, npm ci e build (páginas PT/EN, blog, minificação e smoke tests).
 2. npm run package:deploy recria somente dist/ com uma lista explícita de arquivos públicos.
 3. Publicação FTP de dist/ em /public_html/ com FTP_SERVER, FTP_USERNAME e FTP_PASSWORD.
-4. npm run verify:deploy consulta deployment.json e compara o SHA do commit e hashes de HTML, CSS, JS e dados com o build.
+4. npm run verify:deploy consulta deployment.json e compara o SHA do commit e hashes de HTML, CSS, JS e sitemap com o build.
 
 Docs, scripts, tests, dependências, arquivos locais históricos e credenciais não entram no pacote. A pasta dist/ não é versionada. A ação FTP mantém o protocolo existente; alteração para FTPS/SFTP exige verificar suporte no provedor.
 
